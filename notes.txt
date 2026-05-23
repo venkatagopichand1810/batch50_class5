@@ -1,0 +1,49 @@
+JSON => JAVASCRIPT OBJECT NOTATION is the lightweight format used to store and exchange data b/w 
+
+frontend <=> backend
+API <=> applciatons 
+server <=> database
+
+
+
+1) JAVASCRIPT object 
+
+
+
+2) json object
+====================
+{
+    "name": "venkat",... name is key and venkat is the value
+}
+
+json support different data types
+string, numbers, boolean, array, object, null, 
+
+
+{
+    "id": 101,
+    "name": "venkat", 
+    "age": 20,
+    "isMentor": true, 
+    "skills": ["html", "JAVASCRIPT"],
+    "address": {
+        "city": "bangalore", 
+        "pincode": 500036
+    }
+}
+
+
+JSON
+=================
+Keys must have double quotes 
+only data(no functions)
+used for data transfer 
+string format 
+
+
+JAVASCRIPT OBJECT
+========================
+keys double qutoes are optional 
+we can write functions in JAVASCRIPT objec
+used inside the JAVASCRIPT
+object format
